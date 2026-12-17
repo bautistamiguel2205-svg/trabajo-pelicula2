@@ -1,95 +1,181 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Spider-Man | No Way Home</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Miguel Angel">
+  <meta name="description" content="Portafolio personal de Miguel Angel">
+  <title>Portafolio | MIGUEL ANGEL</title>
+
+  <!-- Bootstrap y Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Rubik:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>SPIDER-MAN</h1>
-        <nav>
-            <a href="#inicio">Inicio</a>
-            <a href="#pelicula">Película</a>
-            <a href="#personajes">Personajes</a>
-        </nav>
-    </header>
+  <!-- NAVEGACIÓN -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand logo-marca" href="#inicio" aria-label="Inicio">
+        <span class="logo-circulo">MD</span>
+        <span>Miguel<span class="azul">Angel</span> 
+      </a>
 
-    <section class="portada" id="inicio">
-        <div class="contenido">
-            <h2>NO WAY HOME</h2>
-            <p>Un héroe. Tres universos. Una aventura inolvidable.</p>
-            <a href="#pelicula" class="boton">Descubrir película</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experiencia">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="inicio">
+    <!-- PORTADA -->
+    <section class="hero">
+      <div class="hero-fondo"></div>
+      <div class="container hero-contenido">
+        <div class="hero-texto">
+          <span class="etiqueta">PORTAFOLIO PERSONAL</span>
+          <h1>Hola, soy <span class="azul-claro">Miguel Angel</span></h1>
+          <h2>Estudiante de tecnología y desarrollo web</h2>
+          <p>Me gusta aprender, crear soluciones digitales y desarrollar nuevas habilidades.</p>
+          <a href="#proyectos" class="btn btn-principal">Ver mis proyectos <i class="bi bi-arrow-right"></i></a>
         </div>
+        <div class="hero-foto-marco">
+          <img class="foto-perfil" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIbQ4H4DkwszJYj4uoNbLpfGlElhj6upYSLlvGHWE2Vg&s=10"
+               alt="Fotografía ilustrativa de perfil" loading="eager">
+          <span class="punto-decorativo"></span>
+        </div>
+      </div>
+      <a href="#sobre-mi" class="bajar" aria-label="Bajar"><i class="bi bi-chevron-down"></i></a>
     </section>
 
-    <section class="pelicula" id="pelicula">
-        <h2>Sobre la película</h2>
-
-        <p>
-            Spider-Man: No Way Home (2021) está protagonizada por Tom Holland, 
-            Tobey Maguire y Andrew Garfield como las tres versiones de Peter Parker / Spider-Man, acompañados por Zendaya, 
-            Benedict Cumberbatch y un elenco de villanos clásicos del multiverso.
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="seccion sobre-mi">
+      <div class="container">
+        <div class="titulo-seccion">
+          <span class="sobrelinea">CONOCEME</span>
+          <h2>Sobre mí</h2>
+        </div>
+        <p class="sobre-mi-texto">
+          Soy estudiante y desarrollador/a web en formación. 
+          Me interesa crear páginas claras, modernas y fáciles de utilizar. 
+          En este espacio presento mis conocimientos, proyectos y el camino que estoy construyendo en el mundo de la tecnología.
         </p>
-
-        <p><b>Estreno:</b> Spider-Man: No Way Home (2021) está protagonizada por Tom Holland, 
-            Tobey Maguire y Andrew Garfield como las tres versiones de Peter Parker / Spider-Man, 
-            acompañados por Zendaya, Benedict Cumberbatch y un elenco de villanos clásicos del multiverso.</p>
-        <p><b>Protagonista:</b> 
-Los protagonistas principales de Spider-Man: 
-No Way Home (2021) son Tom Holland, Andrew Garfield y Tobey Maguire en sus respectivas 
-versiones de Peter Parker, 
-encabezando un elenco coral junto a Zendaya, Benedict Cumberbatch y Jacob Batalon</p>
-        <p><b>Género:</b> El género de Spider-Man: No Way Home (2021) 
-            es acción, aventura, ciencia ficción y superhéroes, y está protagonizada por Tom Holland, Zendaya, Benedict Cumberbatch, 
-            Tobey Maguire y Andrew Garfield, junto a un amplio elenco principal</p>
-
-        <button onclick="mostrarDato()">Ver curiosidad</button>
-
-        <p id="curiosidad"></p>
+      </div>
     </section>
 
-    <section class="personajes" id="personajes">
-        <h2>Personajes principales de la pelicula de Spider-Man | No Way Home </h2>
-
-        <div class="contenedor">
-
-            <div class="tarjeta">
-                <img src="https://image.tmdb.org/t/p/w500/2qhIDp44cAqP2clOgt2afQI07X8.jpg" alt="Spider-Man">
-                <h3>Peter Parker</h3>
-                <p>El Spider-Man de Tom Holland es Peter Parker dentro del Universo Cinematográfico de Marvel (UCM) (Tierra-616), un héroe que arranca como estudiante de secundaria 
-                    apadrinado por Tony Stark y termina 
-                    asumiendo una etapa más solitaria y callejera en Nueva York..</p>
-            </div>
-
-            <div class="tarjeta">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKsvLc5HWbXBiAxQBJwBYVCiS_UuY1z13uw7OkHSofKA&s=10" alt="Doctor Strange">
-                <h3>Doctor Strange</h3>
-                <p>Doctor Strange (también conocido en español como Doctor Extraño) es el alias de Stephen Vincent Strange, 
-                    un superhéroe de Marvel Comics y principal protector de la Tierra frente a amenazas mágicas y místicas.
-                    Creado por Stan Lee y Steve Ditko, 
-                    apareció por primera vez en Strange Tales #110 (julio de 1963)..</p>
-            </div>
-
-            <div class="tarjeta">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvt3DLWPQlzyeaQWw64QAB9y0SU3yXfSKDxawF5a-ZsQ&s=10" alt="MJ">
-                <h3>MJ</h3>
-                <p>
-Por lo general, MJ se refiere a Michael Jackson, el cantante, compositor y bailarín estadounidense conocido
-como el «Rey del Pop» (1958–2009), aunque también puede ser el apodo de personajes de ficción o de 
-otros músicos.</p>
-            </div>
-
+    <!-- HABILIDADES -->
+    <section id="experiencia" class="seccion seccion-gris">
+      <div class="container">
+        <div class="titulo-seccion">
+          <span class="sobrelinea">LO QUE ESTOY APRENDIENDO</span>
+          <h2>Mis habilidades</h2>
         </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="habilidad-card">
+              <div class="icono-habilidad"><i class="bi bi-code-slash"></i></div>
+              <h3>Desarrollo web</h3>
+              <p>Creación de páginas web y organización de contenido digital.</p>
+              <div class="etiquetas"><span>HTML</span><span>CSS</span><span>Bootstrap</span></div>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="habilidad-card">
+              <div class="icono-habilidad"><i class="bi bi-laptop"></i></div>
+              <h3>Herramientas digitales</h3>
+              <p>Uso de programas y herramientas para desarrollar trabajos y proyectos.</p>
+              <div class="etiquetas"><span>Visual Studio Code</span><span>Excel</span></div>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="habilidad-card">
+              <div class="icono-habilidad"><i class="bi bi-people"></i></div>
+              <h3>Habilidades personales</h3>
+              <p>Trabajo en equipo, responsabilidad, comunicación y atención al cliente.</p>
+              <div class="etiquetas"><span>Trabajo en equipo</span><span>Comunicación</span></div>
+            </article>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <footer>
-        <p>© 2026 | Página dedicada a Spider-Man</p>
-    </footer>
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="seccion">
+      <div class="container">
+        <div class="titulo-seccion">
+          <span class="sobrelinea">MI TRABAJO</span>
+          <h2>Proyectos recientes</h2>
+          <p>Algunos ejemplos de diseño y desarrollo.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="proyecto-card">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&auto=format&fit=crop&q=85" alt="Computadora con código de programación" loading="lazy">
+              <div class="proyecto-info"><h3>Desarrollo web</h3><p>Práctica de estructura HTML y estilos CSS.</p></div>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="proyecto-card">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&auto=format&fit=crop&q=85" alt="Panel de análisis y gráficos" loading="lazy">
+              <div class="proyecto-info"><h3>Diseño de interfaz</h3><p>Organización visual de información digital.</p></div>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="proyecto-card">
+              <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=900&auto=format&fit=crop&q=85" alt="Diseño de página web en computadora" loading="lazy">
+              <div class="proyecto-info"><h3>Portafolio personal</h3><p>Presentación de habilidades y proyectos.</p></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto">
+      <div class="container">
+        <div class="contacto-caja">
+          <div>
+            <span class="sobrelinea">HABLEMOS</span>
+            <h2>¿Tienes una idea o proyecto?</h2>
+            <p>Estoy interesado en seguir aprendiendo y colaborar en nuevos proyectos.</p>
+          </div>
+          <a class="btn btn-blanco" href="mailto:correo@ejemplo.com"><i class="bi bi-envelope"></i> Escríbeme</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <div class="container text-center">
+      <div class="logo-circulo logo-footer">MD</div>
+      <p class="footer-frase">Si tienes una idea o proyecto, puedes escribirme. Será un gusto conversar.</p>
+      <div class="redes">
+        <a href="VENTA DE PERRAS@.COM" aria-label="Correo"><i class="bi bi-envelope"></i></a>
+        <a href="#inicio" aria-label="Inicio"><i class="bi bi-house"></i></a>
+      </div>
+      <small>© 2026 Miguel Angel. Portafolio personal.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

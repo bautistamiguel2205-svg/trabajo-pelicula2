@@ -1,4 +1,5 @@
 
+
 const curiosidades = [
     "La película reúne a tres generaciones de Spider-Man.",
     "Tom Holland interpreta a Peter Parker.",
